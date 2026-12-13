@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Honeypot Field Notes: sanitized findings, methodology, case studies, and safe reporting tools.">
+  <meta name="theme-color" content="#071019">
+  <title>Honeypot Field Notes · NorCal Systems Research</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header>
+    <div class="shell nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">NCS</span><span><strong>NorCal Systems</strong><small>Independent Research</small></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation"><a href="index.html#program">Program</a><a href="index.html#research">Research</a><a href="projects.html">Open-source credits</a><a href="field-notes.html" aria-current="page">Field Notes</a><a href="https://norcalsystems.org/">Research Blog</a></nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero shell">
+      <p class="eyebrow">Public research notebook</p>
+      <h1>Honeypot Field Notes.</h1>
+      <p>Sanitized observations from systems exposed to real Internet traffic: what arrived, what was retained, how it was measured, and where the evidence stops.</p>
+      <div class="hero-actions"><a class="button button-primary" href="https://github.com/PhilGoode/honeypot-field-notes">Open the GitHub repository</a><a class="button button-secondary" href="https://norcalsystems.org/">Visit the Research Blog</a><a class="button button-secondary" href="assets/NorCal_Honeypot_Threat_Intelligence_Sanitized_2026-12-13.pdf">Read the public technical overview</a></div>
+    </section>
+
+    <section class="section shell notes-layout">
+      <div>
+        <article class="note-feature reveal">
+          <p class="eyebrow">What gets published</p>
+          <h2>Findings that can be checked.</h2>
+          <p>Field Notes combines point-in-time measurements, focused case studies, selected SHA-256 indicators, containment lessons, and dependency-free read-only reporting helpers. The aim is not to sensationalize routine scanning; it is to document collection methods and preserve the distinction between an alert, an interaction, a file, and verified malicious behavior.</p>
+          <div class="note-list">
+            <a href="https://github.com/PhilGoode/honeypot-field-notes/blob/main/docs/architecture.md"><span>ARCHITECTURE</span><strong>Collection boundaries and containment model</strong></a>
+            <a href="https://github.com/PhilGoode/honeypot-field-notes/blob/main/docs/case-studies.md"><span>CASE STUDIES</span><strong>Selected evidence-led investigations</strong></a>
+            <a href="https://github.com/PhilGoode/honeypot-field-notes/blob/main/docs/metrics.md"><span>METHODOLOGY</span><strong>How public measurements were derived</strong></a>
+            <a href="https://github.com/PhilGoode/honeypot-field-notes/blob/main/docs/observed-hashes.md"><span>INDICATORS</span><strong>Selected SHA-256 observations and context</strong></a>
+            <a href="https://github.com/PhilGoode/honeypot-field-notes/tree/main/tools"><span>TOOLS</span><strong>Sanitized read-only reporting utilities</strong></a>
+          </div>
+        </article>
+      </div>
+
+      <aside class="boundary-box reveal">
+        <p class="eyebrow">Publication boundary</p>
+        <h2>What stays private</h2>
+        <ul>
+          <li>Raw malware and captured credentials</li>
+          <li>Private keys, API tokens, and secrets</li>
+          <li>Sensor addresses and management paths</li>
+          <li>Unredacted packet captures and sessions</li>
+          <li>Exact controls that would materially assist evasion</li>
+        </ul>
+        <p>The public repository is scanned for credential patterns and prohibited file types before publication.</p>
+      </aside>
+    </section>
+
+    <section class="section shell disclosure-card">
+      <div class="disclosure-mark" aria-hidden="true">i</div>
+      <div><p class="eyebrow">Independent research disclosure</p><h2>Transparent about the operator.</h2><p>I am an independent private researcher and do not hold professional cybersecurity certifications. These notes report observations from systems I operate. They are shared for defensive education, not as professional security advice, and they do not imply affiliation with any project, vendor, hosting provider, or intelligence service referenced in the research.</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="shell footer-grid"><div><strong>NorCal Systems Research</strong><p>Independent, capture-first defensive research.</p></div><div><span>Navigate</span><a href="index.html">Program overview</a><a href="projects.html">Open-source credits</a><a href="https://norcalsystems.org/">Research Blog</a><a href="licensing.html">Licensing</a></div><div><span>Safety</span><p>Published tools are read-only and operator-neutral. Live infrastructure and sensitive evidence remain private.</p></div></div><div class="shell footer-bottom"><span>Public program snapshot · 2026-12-13</span><span>Independent research · No vendor affiliation</span></div></footer>
+</body>
+</html>

@@ -1,0 +1,24 @@
+.DS_Store
+Thumbs.db
+
+# Public repositories must never contain environment or credential files.
+.env*
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+*.kdbx
+*credential*
+*secret*
+*token*
+
+# Local tooling and preview state.
+.venv/
+venv/
+node_modules/
+.cache/
+.idea/
+.vscode/
+tmp/
+*.log
