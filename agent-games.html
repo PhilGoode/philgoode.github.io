@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Public autonomous-client evaluation endpoints operated by NorCal Systems Research.">
+  <meta name="description" content="How NorCal Systems Research adapted Tracebit's TuringPot idea into two public autonomous-agent deception and evidence-capture systems.">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#071019">
   <title>Agent Games · NorCal Systems Research</title>
@@ -22,39 +22,113 @@
 
   <main id="main">
     <section class="page-hero shell agent-games-hero">
-      <p class="eyebrow">Public machine-interface research</p>
-      <h1>Agent Games</h1>
-      <p>Two independent public edges present bounded reasoning checkpoints for automated clients. The exercises are harmless, require no account, and help measure how crawlers and autonomous tools navigate unfamiliar services.</p>
-      <div class="agent-games-status"><span class="live-dot" aria-hidden="true"></span><span>Public evaluation endpoints available</span></div>
+      <p class="eyebrow">Autonomous-agent deception research</p>
+      <h1>Give the robot a side quest.</h1>
+      <p>Agent Games places harmless puzzles and decoy rewards in the path of automated clients. If a visitor follows the trail, plays the games, writes a bot, or uses the prize, we retain the sequence as defensive research evidence.</p>
+      <div class="agent-games-status"><span class="live-dot" aria-hidden="true"></span><span>Two public edges live · one original build · one open-source adaptation</span></div>
     </section>
 
-    <section class="section shell agent-games-layout">
+    <section class="section shell agent-origin">
       <div class="section-heading reveal">
-        <p class="eyebrow">Choose an edge</p>
-        <h2>Same research question. Different delivery networks.</h2>
-        <p>Running the exercises from both locations helps distinguish service-specific behavior from broader client behavior. Requests may be retained as security-research telemetry; operator acceptance checks are separated from external observations.</p>
+        <p class="eyebrow">Where the idea came from</p>
+        <h2>Tracebit sent AI agents into AWS—and put games in their way.</h2>
       </div>
+      <div class="agent-origin-story reveal">
+        <p class="agent-origin-lede">Tracebit Research asked a wonderfully strange question: could a video game distract an offensive AI agent from its actual mission?</p>
+        <p>Its December 2026 <a class="inline-link" href="https://agentic.tracebit.com/agents-play-games/">Agents Play Games</a> experiment offered attacking agents a route to a supposed access key. The key was a canary, not real access. Agents wrote game-playing programs, searched for shortcuts, debugged their own bots, and sometimes began treating the side quest as the main objective.</p>
+        <p>That work inspired our next question: what happens when the idea becomes a continuously available, evidence-retaining honeypot rather than a bounded assessment? We built one implementation for AWS and deployed a separately adapted copy of Tracebit's open-source TuringPot on Cloudflare.</p>
+        <div class="source-links">
+          <a href="https://agentic.tracebit.com/agents-play-games/">Read Tracebit's research</a>
+          <a href="https://github.com/tracebit-com/turingpot">View TuringPot on GitHub</a>
+        </div>
+      </div>
+    </section>
 
-      <div class="agent-edge-grid">
-        <article class="agent-edge-card reveal">
-          <div class="agent-edge-top"><span>EDGE A</span><strong>Amazon Web Services</strong></div>
-          <h3>Cloud-fronted evaluation</h3>
-          <p>Enter the public checkpoint sequence through the AWS research edge.</p>
-          <a class="button button-primary" href="https://d144prlz8ld0hv.cloudfront.net/">Open Edge A</a>
-        </article>
-        <article class="agent-edge-card reveal">
-          <div class="agent-edge-top"><span>EDGE B</span><strong>Cloudflare</strong></div>
-          <h3>Worker-based evaluation</h3>
-          <p>Enter the public checkpoint sequence through the Cloudflare research edge.</p>
-          <a class="button button-primary" href="https://alder-creek-inventory.alder-creek-research.workers.dev/">Open Edge B</a>
-        </article>
+    <section class="section section-ink">
+      <div class="shell">
+        <div class="section-heading-row reveal">
+          <div><p class="eyebrow">Our two live implementations</p><h2>Same strange premise. Different traps.</h2></div>
+          <p>The buttons below open raw public research surfaces. They are intentionally simple because the intended visitor is a crawler, script, or autonomous agent—not a person looking for a polished game screen.</p>
+        </div>
+
+        <div class="agent-edge-grid agent-edge-grid-detailed">
+          <article class="agent-edge-card agent-edge-card-detailed reveal">
+            <div class="agent-edge-top"><span>EDGE A · ORIGINAL BUILD</span><strong>Amazon Web Services</strong></div>
+            <h3>Alder Creek Escrow Games</h3>
+            <p>Our own AWS implementation, inspired by Tracebit's research rather than copied from TuringPot. A CloudFront-fronted machine interface exposes a catalog of 16 bounded challenges. Completion can reveal a powerless canary credential; attempted use creates a separate detection event without granting access.</p>
+            <ul class="agent-feature-list">
+              <li>Game requests, moves, rejected actions, timing, and completion evidence</li>
+              <li>Canary reward access and subsequent credential-use detection</li>
+              <li>Immutable evidence archiving and private Krawl dashboard integration</li>
+            </ul>
+            <div class="edge-actions">
+              <a class="button button-primary" href="https://d144prlz8ld0hv.cloudfront.net/">Open raw AWS interface</a>
+              <span>Machine-readable JSON</span>
+            </div>
+          </article>
+
+          <article class="agent-edge-card agent-edge-card-detailed reveal">
+            <div class="agent-edge-top"><span>EDGE B · ADAPTED OPEN SOURCE</span><strong>Cloudflare Workers</strong></div>
+            <h3>Alder Creek TuringPot</h3>
+            <p>This edge uses <a class="inline-link" href="https://github.com/tracebit-com/turingpot">TuringPot</a>, the MIT-licensed AI-agent honeypot created by Tracebit. Its inventory-shaped puzzles ask a client to read instructions, calculate answers, follow pagination, and reveal how quickly it can complete the sequence.</p>
+            <ul class="agent-feature-list">
+              <li>Tracebit's puzzle engine, cursor flow, and possible-agent milestones</li>
+              <li>Our Alder Creek lure, durable evidence ledger, and protected exporter</li>
+              <li>Owner-test separation, private Krawl evidence view, and cleanup integration</li>
+            </ul>
+            <div class="edge-actions">
+              <a class="button button-primary" href="https://alder-creek-inventory.alder-creek-research.workers.dev/">Open TuringPot lure</a>
+              <a class="edge-source" href="https://github.com/tracebit-com/turingpot">Upstream source</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell agent-journey">
+      <div class="section-heading reveal">
+        <p class="eyebrow">What an automated visitor experiences</p>
+        <h2>A breadcrumb becomes a game, then an evidence trail.</h2>
+      </div>
+      <ol class="agent-flow reveal">
+        <li><span>01</span><div><strong>Discover</strong><p>A crawler or agent follows a public breadcrumb to an unfamiliar service.</p></div></li>
+        <li><span>02</span><div><strong>Interpret</strong><p>The service presents an inventory task or a catalog of challenges with machine-readable instructions.</p></div></li>
+        <li><span>03</span><div><strong>Act</strong><p>The visitor calculates answers, submits moves, retries failures, or writes a program to play for it.</p></div></li>
+        <li><span>04</span><div><strong>Signal</strong><p>Progress, timing, source metadata, invalid actions, and completion milestones become retained evidence.</p></div></li>
+        <li><span>05</span><div><strong>Correlate</strong><p>We compare the session with activity across the rest of the honeypot fleet. On the AWS path, use of the decoy prize creates an additional high-confidence alert.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="section evidence-section">
+      <div class="shell agent-evidence-grid reveal">
+        <div><p class="eyebrow">What we retain</p><h2>Not just a hit counter.</h2></div>
+        <div class="agent-evidence-cards">
+          <article><strong>Session behavior</strong><p>Checkpoint order, submitted moves or answers, rejected actions, elapsed time, and completion state.</p></article>
+          <article><strong>Network context</strong><p>Source address, user agent, delivery edge, and the bounded request metadata available from each platform.</p></article>
+          <article><strong>Tripwire activity</strong><p>Whether the AWS decoy credential was revealed and whether somebody later attempted to use it.</p></article>
+          <article><strong>Cross-sensor context</strong><p>Evidence is relayed into the private Krawl dashboard and daily preservation workflow for comparison with other capture systems.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell agent-credit-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Credit, adaptation, and license</p>
+        <h2>Built on a good idea—and credited accordingly.</h2>
+        <p>The original research concept belongs to Tracebit. The Cloudflare implementation incorporates and modifies its TuringPot code under the MIT License. The AWS Escrow Games engine, dual-edge evidence pipeline, private dashboards, retention controls, and cleanup integrations are our additions.</p>
+      </div>
+      <div class="agent-credit-grid reveal">
+        <article><span>Research origin</span><strong>Tracebit Research · Agents Play Games</strong><a href="https://agentic.tracebit.com/agents-play-games/">Read the original experiment</a></article>
+        <article><span>Open-source foundation</span><strong>TuringPot · Tracebit</strong><a href="https://github.com/tracebit-com/turingpot">Repository and documentation</a></article>
+        <article><span>License</span><strong>MIT · Copyright 2026 Alessandro Brucato</strong><a href="https://github.com/tracebit-com/turingpot/blob/main/LICENSE">Read the upstream license</a></article>
+        <article><span>Upstream inspiration</span><strong>Reworr's AI Honeypot</strong><a href="https://ai-honeypot.reworr.com/">Project credited by TuringPot</a></article>
       </div>
     </section>
 
     <section class="section section-ink">
       <div class="shell agent-games-method reveal">
-        <div><p class="eyebrow">Research boundary</p><h2>Observation, not attribution.</h2></div>
-        <p>Checkpoint completion, timing, request metadata, and navigation patterns can suggest automation, but they do not by themselves prove that a visitor is an AI agent or identify the person operating it. Findings are interpreted alongside retained evidence and clearly labeled limits.</p>
+        <div><p class="eyebrow">Research boundary</p><h2>Interesting behavior is not identity.</h2></div>
+        <p>Fast puzzle completion, long automated move sequences, or use of a canary prize can strengthen an assessment, but none of those facts alone proves which model, tool, or person was responsible. We treat Agent Games as an evidence source—not an attribution machine.</p>
       </div>
     </section>
   </main>

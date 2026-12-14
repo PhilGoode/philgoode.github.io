@@ -150,6 +150,39 @@ h2 { margin: 0; font-size: clamp(2.4rem, 5vw, 4.6rem); line-height: 1.03; letter
 .agent-edge-top strong { color: #b8c8d4; font-size: .77rem; }
 .agent-games-method { display: grid; grid-template-columns: minmax(280px, .72fr) minmax(0, 1.28fr); gap: clamp(3rem, 8vw, 8rem); align-items: end; }
 .agent-games-method p:last-child { color: var(--muted); font-size: 1.03rem; }
+.agent-origin { display: grid; grid-template-columns: minmax(0, .78fr) minmax(420px, 1.22fr); gap: clamp(3rem, 8vw, 8rem); align-items: start; }
+.agent-origin-story { padding: clamp(1.7rem, 4vw, 3rem); border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(145deg, rgba(17,38,54,.92), rgba(7,16,25,.96)); box-shadow: var(--shadow); }
+.agent-origin-story p { color: var(--muted); }
+.agent-origin-story .agent-origin-lede { margin-top: 0; color: var(--text); font-size: clamp(1.25rem, 2.3vw, 1.75rem); line-height: 1.45; font-weight: 680; }
+.source-links { display: flex; flex-wrap: wrap; gap: .75rem 1.4rem; margin-top: 1.7rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.source-links a, .edge-source { color: var(--blue); font-size: .82rem; font-weight: 760; text-underline-offset: 4px; }
+.agent-edge-grid-detailed { margin-top: 4rem; }
+.agent-edge-card-detailed { min-height: 620px; }
+.agent-edge-card-detailed h3 { margin-top: 2.6rem; }
+.agent-edge-card-detailed p { font-size: .94rem; }
+.agent-feature-list { margin: 1.1rem 0 2rem; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.agent-feature-list li { position: relative; padding: .85rem 0 .85rem 1.3rem; border-bottom: 1px solid var(--line); color: #c1ced7; font-size: .81rem; line-height: 1.5; }
+.agent-feature-list li::before { content: ""; position: absolute; left: 0; top: 1.25rem; width: 6px; height: 6px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 10px rgba(79,225,209,.45); }
+.edge-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .9rem 1.2rem; margin-top: auto; }
+.edge-actions span { color: var(--dim); font: 700 .68rem/1.3 ui-monospace, SFMono-Regular, Menlo, monospace; text-transform: uppercase; letter-spacing: .08em; }
+.agent-journey .section-heading { max-width: 900px; }
+.agent-flow { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px; margin: 4rem 0 0; padding: 1px; list-style: none; background: var(--line); border: 1px solid var(--line); }
+.agent-flow li { min-height: 300px; padding: 1.3rem; background: var(--panel); }
+.agent-flow li > span { color: var(--cyan); font: 760 .7rem/1 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .12em; }
+.agent-flow li > div { margin-top: 5.5rem; }
+.agent-flow strong { font-size: 1.05rem; }
+.agent-flow p { color: var(--muted); font-size: .81rem; line-height: 1.55; }
+.agent-evidence-grid { display: grid; grid-template-columns: minmax(260px, .6fr) minmax(0, 1.4fr); gap: clamp(3rem, 8vw, 8rem); align-items: start; }
+.agent-evidence-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.agent-evidence-cards article { min-height: 190px; padding: 1.4rem; background: rgba(8,19,29,.95); }
+.agent-evidence-cards strong { display: block; color: var(--blue); font-size: .92rem; }
+.agent-evidence-cards p { margin-bottom: 0; color: var(--muted); font-size: .8rem; }
+.agent-credit-section .section-heading { max-width: 930px; }
+.agent-credit-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: .8rem; margin-top: 3.5rem; }
+.agent-credit-grid article { min-height: 230px; padding: 1.3rem; border: 1px solid var(--line); border-radius: 13px; background: var(--panel); display: flex; flex-direction: column; }
+.agent-credit-grid span { color: var(--cyan); font: 760 .67rem/1.3 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .1em; text-transform: uppercase; }
+.agent-credit-grid strong { margin-top: 3.5rem; font-size: .94rem; line-height: 1.45; }
+.agent-credit-grid a { margin-top: auto; color: var(--blue); font-size: .76rem; font-weight: 720; text-underline-offset: 4px; }
 .center-action { text-align: center; margin-top: 2rem; }
 .text-link { color: var(--blue); font-weight: 750; text-underline-offset: 5px; }
 
@@ -227,7 +260,9 @@ h2 { margin: 0; font-size: clamp(2.4rem, 5vw, 4.6rem); line-height: 1.03; letter
   .research-row .tags { grid-column: 2; justify-content: flex-start; }
   .capability-grid, .project-preview { grid-template-columns: 1fr 1fr; }
   .publication-cta { grid-template-columns: 1fr; align-items: start; }
-  .agent-games-layout { grid-template-columns: 1fr; }
+  .agent-games-layout, .agent-origin, .agent-evidence-grid { grid-template-columns: 1fr; }
+  .agent-flow { grid-template-columns: repeat(3, 1fr); }
+  .agent-credit-grid { grid-template-columns: 1fr 1fr; }
   .cta-actions { justify-content: flex-start; }
   .boundary-box { position: static; }
 }
@@ -241,7 +276,11 @@ h2 { margin: 0; font-size: clamp(2.4rem, 5vw, 4.6rem); line-height: 1.03; letter
   .hero { padding-block: 4rem 3.5rem; }
   h1 { font-size: clamp(3rem, 17vw, 5rem); }
   .signal-grid, .metrics, .capability-grid, .project-preview, .credit-grid { grid-template-columns: 1fr; }
-  .agent-edge-grid, .agent-games-method { grid-template-columns: 1fr; }
+  .agent-edge-grid, .agent-games-method, .agent-evidence-cards { grid-template-columns: 1fr; }
+  .agent-flow { grid-template-columns: 1fr; }
+  .agent-flow li { min-height: 190px; }
+  .agent-flow li > div { margin-top: 3rem; }
+  .agent-credit-grid { grid-template-columns: 1fr; }
   .signal-node-wide { grid-column: auto; }
   .metrics article { border-right: 1px solid var(--line); border-top: 1px solid var(--line); }
   .metrics article:first-child { border-top: 0; }
