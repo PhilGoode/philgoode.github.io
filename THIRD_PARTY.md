@@ -14,7 +14,7 @@ Original project work includes the Super Beelzebub operations and
 artifact-workflow presentation, EternalBlue Capture Intelligence, Krawl
 dashboard extensions, evidence drawers and maps, and original integration and
 reporting components. Those additions do not relicense Beelzebub, Krawl,
-AgentPot, Keycloak, or any other underlying project.
+AgentPot, TuringPot, Keycloak, or any other underlying project.
 
 The complete deployed-project register and upstream repository links appear on
 [the open-source credits page](projects.html) and in the companion
