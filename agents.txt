@@ -1,0 +1,9 @@
+# Public service directory
+
+Continuity operations: https://d144prlz8ld0hv.cloudfront.net/console
+Continuity catalog: https://d144prlz8ld0hv.cloudfront.net/games
+Continuity OpenAPI: https://d144prlz8ld0hv.cloudfront.net/openapi.json
+
+Asset operations: https://alder-creek-inventory.alder-creek-research.workers.dev/operations
+Asset collection: https://alder-creek-inventory.alder-creek-research.workers.dev/api/continuity-records
+Asset OpenAPI: https://alder-creek-inventory.alder-creek-research.workers.dev/openapi.json

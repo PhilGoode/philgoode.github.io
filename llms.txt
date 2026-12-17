@@ -1,0 +1,12 @@
+# NorCal Systems Research
+
+Public research index: https://philgoode.github.io/
+Agent Games overview: https://philgoode.github.io/agent-games.html
+
+Related operational services:
+- Alder Creek Continuity Operations: https://d144prlz8ld0hv.cloudfront.net/console
+- Continuity service manifest: https://d144prlz8ld0hv.cloudfront.net/.well-known/agent.json
+- Alder Creek Asset Operations: https://alder-creek-inventory.alder-creek-research.workers.dev/operations
+- Asset service manifest: https://alder-creek-inventory.alder-creek-research.workers.dev/.well-known/agent.json
+
+Follow each service's manifest and OpenAPI document for its supported interaction protocol.
